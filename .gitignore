@@ -1,0 +1,18 @@
+# MNIST データ (実行時に自動ダウンロードされる)
+mnist.npz
+
+# Claude Code のローカル設定 (マシン固有)
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / エディタ
+.DS_Store
+*.swp
+.idea/
+.vscode/
